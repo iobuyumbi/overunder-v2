@@ -1,20 +1,20 @@
 {
   "overall": {
     "all": {
-      "n": 958,
-      "w": 759,
-      "l": 199,
-      "profit": 164.5,
-      "win_pct": 79.2
+      "n": 1891,
+      "w": 1514,
+      "l": 377,
+      "profit": 335.0,
+      "win_pct": 80.1
     }
   },
   "by_signal": {
     "NOT_FOUND": {
-      "n": 391,
-      "w": 309,
-      "l": 82,
-      "profit": 67.0,
-      "win_pct": 79.0
+      "n": 796,
+      "w": 650,
+      "l": 146,
+      "profit": 148.5,
+      "win_pct": 81.7
     },
     "AGREE_UNDER": {
       "n": 3,
@@ -24,83 +24,83 @@
       "win_pct": 66.7
     },
     "AGREE_HOME": {
-      "n": 20,
-      "w": 12,
-      "l": 8,
-      "profit": 1.2,
-      "win_pct": 60.0
+      "n": 35,
+      "w": 23,
+      "l": 12,
+      "profit": 3.3,
+      "win_pct": 65.7
     },
     "AGREE_HOME_DW": {
-      "n": 51,
-      "w": 43,
-      "l": 8,
-      "profit": 10.5,
-      "win_pct": 84.3
+      "n": 97,
+      "w": 82,
+      "l": 15,
+      "profit": 20.1,
+      "win_pct": 84.5
     },
     "AGREE_HOME_SCORE": {
-      "n": 41,
-      "w": 39,
-      "l": 2,
-      "profit": 11.1,
-      "win_pct": 95.1
+      "n": 83,
+      "w": 78,
+      "l": 5,
+      "profit": 21.9,
+      "win_pct": 94.0
     },
     "AGREE_AWAY_SCORE": {
-      "n": 24,
-      "w": 16,
-      "l": 8,
-      "profit": 2.2,
-      "win_pct": 66.7
+      "n": 42,
+      "w": 30,
+      "l": 12,
+      "profit": 4.8,
+      "win_pct": 71.4
     },
     "DIVERGE": {
-      "n": 105,
-      "w": 81,
-      "l": 24,
-      "profit": 16.6,
-      "win_pct": 77.1
+      "n": 204,
+      "w": 148,
+      "l": 56,
+      "profit": 26.8,
+      "win_pct": 72.5
     },
     "none": {
-      "n": 244,
-      "w": 190,
-      "l": 54,
-      "profit": 39.4,
-      "win_pct": 77.9
+      "n": 485,
+      "w": 382,
+      "l": 103,
+      "profit": 81.9,
+      "win_pct": 78.8
     },
     "AGREE_OVER15": {
-      "n": 21,
-      "w": 17,
-      "l": 4,
-      "profit": 3.9,
-      "win_pct": 81.0
+      "n": 36,
+      "w": 27,
+      "l": 9,
+      "profit": 5.4,
+      "win_pct": 75.0
     },
     "AGREE_OVER": {
-      "n": 51,
-      "w": 46,
-      "l": 5,
-      "profit": 12.3,
-      "win_pct": 90.2
+      "n": 98,
+      "w": 85,
+      "l": 13,
+      "profit": 21.6,
+      "win_pct": 86.7
     },
     "AGREE_BTTS": {
-      "n": 7,
-      "w": 4,
-      "l": 3,
-      "profit": 0.0,
-      "win_pct": 57.1
+      "n": 12,
+      "w": 7,
+      "l": 5,
+      "profit": 0.4,
+      "win_pct": 58.3
     }
   },
   "by_tier": {
     "\ud83d\udd25 Premium": {
-      "n": 686,
-      "w": 548,
-      "l": 138,
-      "profit": 120.8,
-      "win_pct": 79.9
+      "n": 1400,
+      "w": 1129,
+      "l": 271,
+      "profit": 253.3,
+      "win_pct": 80.6
     },
     "\u2705 Solid": {
-      "n": 272,
-      "w": 211,
-      "l": 61,
-      "profit": 43.7,
-      "win_pct": 77.6
+      "n": 491,
+      "w": 385,
+      "l": 106,
+      "profit": 81.7,
+      "win_pct": 78.4
     }
   },
   "by_market": {
@@ -112,53 +112,53 @@
       "win_pct": 60.0
     },
     "home": {
-      "n": 51,
-      "w": 35,
-      "l": 16,
-      "profit": 5.7,
-      "win_pct": 68.6
+      "n": 98,
+      "w": 70,
+      "l": 28,
+      "profit": 12.6,
+      "win_pct": 71.4
     },
     "home_dw": {
-      "n": 155,
-      "w": 129,
-      "l": 26,
-      "profit": 30.9,
-      "win_pct": 83.2
+      "n": 290,
+      "w": 245,
+      "l": 45,
+      "profit": 60.0,
+      "win_pct": 84.5
     },
     "home_sc": {
-      "n": 205,
-      "w": 185,
-      "l": 20,
-      "profit": 49.5,
-      "win_pct": 90.2
+      "n": 408,
+      "w": 366,
+      "l": 42,
+      "profit": 97.2,
+      "win_pct": 89.7
     },
     "away_sc": {
-      "n": 238,
-      "w": 180,
-      "l": 58,
-      "profit": 34.1,
-      "win_pct": 75.6
+      "n": 477,
+      "w": 359,
+      "l": 118,
+      "profit": 67.5,
+      "win_pct": 75.3
     },
     "over": {
-      "n": 135,
-      "w": 95,
-      "l": 40,
-      "profit": 15.5,
-      "win_pct": 70.4
+      "n": 270,
+      "w": 194,
+      "l": 76,
+      "profit": 34.4,
+      "win_pct": 71.9
     },
     "over15": {
-      "n": 147,
-      "w": 122,
-      "l": 25,
-      "profit": 29.1,
-      "win_pct": 83.0
+      "n": 301,
+      "w": 255,
+      "l": 46,
+      "profit": 62.7,
+      "win_pct": 84.7
     },
     "btts": {
-      "n": 22,
-      "w": 10,
-      "l": 12,
-      "profit": -0.6,
-      "win_pct": 45.5
+      "n": 42,
+      "w": 22,
+      "l": 20,
+      "profit": 0.3,
+      "win_pct": 52.4
     }
   },
   "by_league": {
@@ -170,39 +170,39 @@
       "win_pct": 90.0
     },
     "Spanish Segunda": {
-      "n": 10,
-      "w": 6,
-      "l": 4,
-      "profit": 0.6,
-      "win_pct": 60.0
+      "n": 23,
+      "w": 17,
+      "l": 6,
+      "profit": 3.4,
+      "win_pct": 73.9
     },
     "Nations League": {
-      "n": 16,
-      "w": 9,
+      "n": 18,
+      "w": 11,
       "l": 7,
-      "profit": 0.3,
-      "win_pct": 56.2
+      "profit": 0.9,
+      "win_pct": 61.1
     },
     "Northern Irish Premier League": {
-      "n": 7,
-      "w": 6,
-      "l": 1,
-      "profit": 1.5,
-      "win_pct": 85.7
+      "n": 10,
+      "w": 8,
+      "l": 2,
+      "profit": 1.8,
+      "win_pct": 80.0
     },
     "Liga Prof Argentina Torneo": {
-      "n": 8,
-      "w": 6,
+      "n": 12,
+      "w": 10,
       "l": 2,
-      "profit": 1.0,
-      "win_pct": 75.0
+      "profit": 2.2,
+      "win_pct": 83.3
     },
     "Uruguay Primera Clausura": {
-      "n": 2,
-      "w": 2,
-      "l": 0,
-      "profit": 0.6,
-      "win_pct": 100.0
+      "n": 7,
+      "w": 4,
+      "l": 3,
+      "profit": 0.3,
+      "win_pct": 57.1
     },
     "Colombia Prim A Finalizacion": {
       "n": 12,
@@ -212,88 +212,88 @@
       "win_pct": 58.3
     },
     "Ryman Premier": {
-      "n": 39,
-      "w": 32,
-      "l": 7,
-      "profit": 7.3,
-      "win_pct": 82.1
+      "n": 102,
+      "w": 71,
+      "l": 31,
+      "profit": 11.7,
+      "win_pct": 69.6
     },
     "Football League Trophy": {
-      "n": 15,
-      "w": 11,
-      "l": 4,
-      "profit": 2.0,
-      "win_pct": 73.3
+      "n": 31,
+      "w": 24,
+      "l": 7,
+      "profit": 4.9,
+      "win_pct": 77.4
     },
     "Unibond Premier": {
-      "n": 48,
-      "w": 35,
-      "l": 13,
-      "profit": 6.5,
-      "win_pct": 72.9
+      "n": 96,
+      "w": 77,
+      "l": 19,
+      "profit": 16.9,
+      "win_pct": 80.2
     },
     "Football Conference South": {
-      "n": 17,
-      "w": 14,
-      "l": 3,
-      "profit": 3.2,
-      "win_pct": 82.4
+      "n": 44,
+      "w": 37,
+      "l": 7,
+      "profit": 8.9,
+      "win_pct": 84.1
     },
     "Paraguay League Clausura": {
-      "n": 2,
-      "w": 2,
-      "l": 0,
+      "n": 4,
+      "w": 3,
+      "l": 1,
       "profit": 0.6,
-      "win_pct": 100.0
+      "win_pct": 75.0
     },
     "Scottish Highland League": {
-      "n": 38,
-      "w": 32,
+      "n": 56,
+      "w": 50,
       "l": 6,
-      "profit": 7.8,
-      "win_pct": 84.2
+      "profit": 13.1,
+      "win_pct": 89.3
     },
     "MLS": {
-      "n": 50,
-      "w": 45,
-      "l": 5,
-      "profit": 11.8,
-      "win_pct": 90.0
+      "n": 77,
+      "w": 62,
+      "l": 15,
+      "profit": 13.7,
+      "win_pct": 80.5
     },
     "Southern League Premier": {
-      "n": 28,
-      "w": 24,
+      "n": 49,
+      "w": 45,
       "l": 4,
-      "profit": 5.8,
-      "win_pct": 85.7
+      "profit": 12.0,
+      "win_pct": 91.8
     },
     "Peru Liga 1 Clausura": {
-      "n": 26,
-      "w": 19,
-      "l": 7,
-      "profit": 3.5,
-      "win_pct": 73.1
+      "n": 39,
+      "w": 30,
+      "l": 9,
+      "profit": 6.2,
+      "win_pct": 76.9
     },
     "Peru Liga 1 Acumulada": {
-      "n": 26,
-      "w": 19,
-      "l": 7,
-      "profit": 3.5,
-      "win_pct": 73.1
+      "n": 39,
+      "w": 30,
+      "l": 9,
+      "profit": 6.2,
+      "win_pct": 76.9
     },
     "Romanian Liga 1": {
-      "n": 11,
-      "w": 11,
-      "l": 0,
-      "profit": 3.2,
-      "win_pct": 100.0
+      "n": 23,
+      "w": 20,
+      "l": 3,
+      "profit": 4.9,
+      "win_pct": 87.0
     },
     "Brazilian Serie A": {
-      "n": 10,
-      "w": 9,
-      "l": 1,
-      "profit": 2.4,
-      "win_pct": 90.0
+      "n": 14,
+      "w": 12,
+      "l": 2,
+      "profit": 3.0,
+      "win_pct": 85.7
     },
     "League of Ireland Div 1": {
       "n": 13,
@@ -303,312 +303,312 @@
       "win_pct": 61.5
     },
     "Norwegian Tippeligaen": {
-      "n": 24,
-      "w": 20,
-      "l": 4,
-      "profit": 4.6,
-      "win_pct": 83.3
+      "n": 56,
+      "w": 47,
+      "l": 9,
+      "profit": 11.3,
+      "win_pct": 83.9
     },
     "Welsh Premier": {
-      "n": 14,
-      "w": 12,
-      "l": 2,
-      "profit": 3.0,
-      "win_pct": 85.7
+      "n": 30,
+      "w": 27,
+      "l": 3,
+      "profit": 7.1,
+      "win_pct": 90.0
     },
     "Belgium League": {
-      "n": 14,
-      "w": 11,
-      "l": 3,
-      "profit": 2.3,
-      "win_pct": 78.6
+      "n": 33,
+      "w": 28,
+      "l": 5,
+      "profit": 6.8,
+      "win_pct": 84.8
     },
     "German Bundesliga": {
-      "n": 24,
-      "w": 17,
-      "l": 7,
-      "profit": 2.8,
-      "win_pct": 70.8
+      "n": 35,
+      "w": 26,
+      "l": 9,
+      "profit": 4.9,
+      "win_pct": 74.3
     },
     "Netherlands League": {
-      "n": 30,
-      "w": 26,
-      "l": 4,
-      "profit": 6.4,
-      "win_pct": 86.7
+      "n": 68,
+      "w": 59,
+      "l": 9,
+      "profit": 14.8,
+      "win_pct": 86.8
     },
     "Czech Liga": {
-      "n": 4,
-      "w": 3,
-      "l": 1,
+      "n": 6,
+      "w": 4,
+      "l": 2,
       "profit": 0.6,
-      "win_pct": 75.0
+      "win_pct": 66.7
     },
     "Belarus League": {
-      "n": 4,
-      "w": 3,
+      "n": 6,
+      "w": 5,
       "l": 1,
-      "profit": 0.6,
-      "win_pct": 75.0
+      "profit": 1.2,
+      "win_pct": 83.3
     },
     "National League": {
-      "n": 20,
-      "w": 19,
-      "l": 1,
-      "profit": 5.3,
-      "win_pct": 95.0
+      "n": 43,
+      "w": 39,
+      "l": 4,
+      "profit": 10.5,
+      "win_pct": 90.7
     },
     "Football League One": {
-      "n": 18,
-      "w": 16,
-      "l": 2,
-      "profit": 4.2,
+      "n": 36,
+      "w": 32,
+      "l": 4,
+      "profit": 8.2,
       "win_pct": 88.9
     },
     "Spanish La Liga": {
-      "n": 21,
-      "w": 17,
-      "l": 4,
-      "profit": 3.8,
-      "win_pct": 81.0
+      "n": 37,
+      "w": 32,
+      "l": 5,
+      "profit": 7.9,
+      "win_pct": 86.5
     },
     "Premier League": {
-      "n": 16,
-      "w": 10,
-      "l": 6,
-      "profit": 1.1,
-      "win_pct": 62.5
+      "n": 28,
+      "w": 20,
+      "l": 8,
+      "profit": 3.4,
+      "win_pct": 71.4
     },
     "Swiss Super League": {
-      "n": 22,
-      "w": 17,
-      "l": 5,
-      "profit": 3.7,
-      "win_pct": 77.3
+      "n": 44,
+      "w": 36,
+      "l": 8,
+      "profit": 8.5,
+      "win_pct": 81.8
     },
     "Japanese J2 League": {
-      "n": 4,
-      "w": 3,
-      "l": 1,
-      "profit": 0.6,
-      "win_pct": 75.0
+      "n": 15,
+      "w": 13,
+      "l": 2,
+      "profit": 3.2,
+      "win_pct": 86.7
     },
     "Football Conference North": {
-      "n": 10,
-      "w": 6,
-      "l": 4,
-      "profit": 0.6,
-      "win_pct": 60.0
+      "n": 29,
+      "w": 23,
+      "l": 6,
+      "profit": 4.9,
+      "win_pct": 79.3
     },
     "Football League Two": {
-      "n": 10,
-      "w": 7,
-      "l": 3,
-      "profit": 1.2,
-      "win_pct": 70.0
+      "n": 28,
+      "w": 21,
+      "l": 7,
+      "profit": 4.2,
+      "win_pct": 75.0
     },
     "Croatian HNL": {
-      "n": 2,
-      "w": 1,
-      "l": 1,
-      "profit": 0.0,
-      "win_pct": 50.0
+      "n": 6,
+      "w": 4,
+      "l": 2,
+      "profit": 0.5,
+      "win_pct": 66.7
     },
     "Hungarian League": {
-      "n": 11,
-      "w": 8,
+      "n": 18,
+      "w": 15,
       "l": 3,
-      "profit": 1.5,
-      "win_pct": 72.7
+      "profit": 3.6,
+      "win_pct": 83.3
     },
     "Serbian League": {
-      "n": 3,
-      "w": 3,
-      "l": 0,
-      "profit": 0.9,
-      "win_pct": 100.0
-    },
-    "Scottish League Two": {
-      "n": 10,
-      "w": 9,
-      "l": 1,
-      "profit": 2.3,
-      "win_pct": 90.0
-    },
-    "French Ligue 1": {
-      "n": 18,
-      "w": 16,
-      "l": 2,
-      "profit": 4.2,
-      "win_pct": 88.9
-    },
-    "German Bundesliga 2": {
-      "n": 14,
-      "w": 10,
-      "l": 4,
-      "profit": 1.7,
-      "win_pct": 71.4
-    },
-    "Turkish Super Lig": {
-      "n": 13,
-      "w": 8,
-      "l": 5,
-      "profit": 1.0,
-      "win_pct": 61.5
-    },
-    "Russian Premier": {
-      "n": 7,
-      "w": 5,
-      "l": 2,
-      "profit": 0.8,
-      "win_pct": 71.4
-    },
-    "Japanese J1 League": {
-      "n": 13,
-      "w": 11,
-      "l": 2,
-      "profit": 2.6,
-      "win_pct": 84.6
-    },
-    "Scottish League One": {
-      "n": 10,
-      "w": 8,
-      "l": 2,
-      "profit": 1.7,
-      "win_pct": 80.0
-    },
-    "Austrian Bundesliga": {
       "n": 11,
       "w": 11,
       "l": 0,
       "profit": 3.3,
       "win_pct": 100.0
     },
-    "Swedish Superettan": {
-      "n": 9,
-      "w": 7,
-      "l": 2,
-      "profit": 1.7,
-      "win_pct": 77.8
-    },
-    "Israeli League": {
-      "n": 13,
-      "w": 11,
-      "l": 2,
-      "profit": 2.7,
-      "win_pct": 84.6
-    },
-    "Scottish Lowland League": {
-      "n": 9,
-      "w": 4,
-      "l": 5,
-      "profit": -0.4,
-      "win_pct": 44.4
-    },
-    "Portuguese Liga": {
-      "n": 5,
-      "w": 3,
-      "l": 2,
-      "profit": 0.3,
-      "win_pct": 60.0
-    },
-    "Venezuela Primera Clausura": {
-      "n": 6,
-      "w": 5,
-      "l": 1,
-      "profit": 1.2,
-      "win_pct": 83.3
-    },
-    "Football League Championship": {
-      "n": 12,
-      "w": 6,
-      "l": 6,
-      "profit": -0.2,
-      "win_pct": 50.0
-    },
-    "Mexican Primera Apertura": {
-      "n": 14,
+    "Scottish League Two": {
+      "n": 15,
       "w": 14,
-      "l": 0,
-      "profit": 4.2,
-      "win_pct": 100.0
-    },
-    "Chile Primera": {
-      "n": 6,
-      "w": 5,
       "l": 1,
-      "profit": 1.2,
-      "win_pct": 83.3
+      "profit": 3.7,
+      "win_pct": 93.3
     },
-    "Polish Ekstraklasa": {
-      "n": 9,
-      "w": 8,
-      "l": 1,
-      "profit": 2.1,
-      "win_pct": 88.9
+    "French Ligue 1": {
+      "n": 29,
+      "w": 25,
+      "l": 4,
+      "profit": 6.3,
+      "win_pct": 86.2
     },
-    "Ecuador Liga Pro": {
-      "n": 2,
-      "w": 1,
-      "l": 1,
-      "profit": -0.1,
-      "win_pct": 50.0
+    "German Bundesliga 2": {
+      "n": 20,
+      "w": 15,
+      "l": 5,
+      "profit": 2.9,
+      "win_pct": 75.0
     },
-    "Italian Serie A": {
-      "n": 5,
-      "w": 4,
-      "l": 1,
-      "profit": 1.0,
+    "Turkish Super Lig": {
+      "n": 25,
+      "w": 20,
+      "l": 5,
+      "profit": 4.6,
       "win_pct": 80.0
     },
-    "Danish SAS Ligaen": {
-      "n": 6,
-      "w": 5,
+    "Russian Premier": {
+      "n": 11,
+      "w": 7,
+      "l": 4,
+      "profit": 0.9,
+      "win_pct": 63.6
+    },
+    "Japanese J1 League": {
+      "n": 22,
+      "w": 17,
+      "l": 5,
+      "profit": 3.5,
+      "win_pct": 77.3
+    },
+    "Scottish League One": {
+      "n": 21,
+      "w": 17,
+      "l": 4,
+      "profit": 3.9,
+      "win_pct": 81.0
+    },
+    "Austrian Bundesliga": {
+      "n": 28,
+      "w": 26,
+      "l": 2,
+      "profit": 7.1,
+      "win_pct": 92.9
+    },
+    "Swedish Superettan": {
+      "n": 14,
+      "w": 12,
+      "l": 2,
+      "profit": 3.0,
+      "win_pct": 85.7
+    },
+    "Israeli League": {
+      "n": 19,
+      "w": 16,
+      "l": 3,
+      "profit": 3.9,
+      "win_pct": 84.2
+    },
+    "Scottish Lowland League": {
+      "n": 28,
+      "w": 21,
+      "l": 7,
+      "profit": 4.2,
+      "win_pct": 75.0
+    },
+    "Portuguese Liga": {
+      "n": 13,
+      "w": 8,
+      "l": 5,
+      "profit": 0.9,
+      "win_pct": 61.5
+    },
+    "Venezuela Primera Clausura": {
+      "n": 8,
+      "w": 6,
+      "l": 2,
+      "profit": 1.2,
+      "win_pct": 75.0
+    },
+    "Football League Championship": {
+      "n": 37,
+      "w": 24,
+      "l": 13,
+      "profit": 3.0,
+      "win_pct": 64.9
+    },
+    "Mexican Primera Apertura": {
+      "n": 35,
+      "w": 26,
+      "l": 9,
+      "profit": 5.1,
+      "win_pct": 74.3
+    },
+    "Chile Primera": {
+      "n": 8,
+      "w": 6,
+      "l": 2,
+      "profit": 1.2,
+      "win_pct": 75.0
+    },
+    "Polish Ekstraklasa": {
+      "n": 15,
+      "w": 13,
+      "l": 2,
+      "profit": 3.4,
+      "win_pct": 86.7
+    },
+    "Ecuador Liga Pro": {
+      "n": 4,
+      "w": 3,
       "l": 1,
-      "profit": 1.1,
-      "win_pct": 83.3
+      "profit": 0.5,
+      "win_pct": 75.0
+    },
+    "Italian Serie A": {
+      "n": 28,
+      "w": 22,
+      "l": 6,
+      "profit": 4.9,
+      "win_pct": 78.6
+    },
+    "Danish SAS Ligaen": {
+      "n": 13,
+      "w": 10,
+      "l": 3,
+      "profit": 1.9,
+      "win_pct": 76.9
     },
     "Slovenian League": {
-      "n": 1,
-      "w": 1,
+      "n": 2,
+      "w": 2,
       "l": 0,
-      "profit": 0.2,
+      "profit": 0.5,
       "win_pct": 100.0
     },
     "Greek Super League": {
-      "n": 5,
-      "w": 3,
+      "n": 15,
+      "w": 13,
       "l": 2,
-      "profit": 0.3,
-      "win_pct": 60.0
+      "profit": 3.1,
+      "win_pct": 86.7
     },
     "Scottish League Challenge Cup": {
-      "n": 18,
-      "w": 16,
-      "l": 2,
-      "profit": 4.2,
-      "win_pct": 88.9
+      "n": 31,
+      "w": 27,
+      "l": 4,
+      "profit": 6.8,
+      "win_pct": 87.1
     },
     "European Cup": {
-      "n": 19,
-      "w": 18,
-      "l": 1,
-      "profit": 5.0,
-      "win_pct": 94.7
+      "n": 44,
+      "w": 37,
+      "l": 7,
+      "profit": 8.9,
+      "win_pct": 84.1
     },
     "Europa Conference League": {
-      "n": 21,
-      "w": 14,
-      "l": 7,
-      "profit": 2.3,
-      "win_pct": 66.7
+      "n": 37,
+      "w": 24,
+      "l": 13,
+      "profit": 3.2,
+      "win_pct": 64.9
     },
     "Europa League": {
-      "n": 7,
-      "w": 5,
-      "l": 2,
-      "profit": 0.8,
-      "win_pct": 71.4
+      "n": 22,
+      "w": 17,
+      "l": 5,
+      "profit": 3.5,
+      "win_pct": 77.3
     },
     "League of Ireland": {
       "n": 1,
@@ -625,32 +625,32 @@
       "win_pct": 100.0
     },
     "Korean K-League 2": {
-      "n": 5,
-      "w": 3,
+      "n": 13,
+      "w": 11,
       "l": 2,
-      "profit": 0.2,
-      "win_pct": 60.0
+      "profit": 2.6,
+      "win_pct": 84.6
     },
     "Ukrainian League": {
-      "n": 2,
-      "w": 2,
+      "n": 6,
+      "w": 6,
       "l": 0,
-      "profit": 0.6,
+      "profit": 1.8,
       "win_pct": 100.0
     },
     "Swedish Allsvenskan": {
-      "n": 5,
-      "w": 3,
-      "l": 2,
-      "profit": 0.3,
-      "win_pct": 60.0
+      "n": 11,
+      "w": 7,
+      "l": 4,
+      "profit": 0.9,
+      "win_pct": 63.6
     },
     "Scottish Premier": {
-      "n": 3,
-      "w": 3,
-      "l": 0,
-      "profit": 0.8,
-      "win_pct": 100.0
+      "n": 10,
+      "w": 9,
+      "l": 1,
+      "profit": 2.2,
+      "win_pct": 90.0
     },
     "Korean K-League 1": {
       "n": 4,
@@ -667,18 +667,18 @@
       "win_pct": 0.0
     },
     "FA Trophy": {
-      "n": 11,
-      "w": 10,
-      "l": 1,
-      "profit": 2.7,
-      "win_pct": 90.9
+      "n": 31,
+      "w": 24,
+      "l": 7,
+      "profit": 5.1,
+      "win_pct": 77.4
     },
     "Scottish FA Cup": {
-      "n": 18,
-      "w": 17,
-      "l": 1,
-      "profit": 4.8,
-      "win_pct": 94.4
+      "n": 32,
+      "w": 29,
+      "l": 3,
+      "profit": 7.7,
+      "win_pct": 90.6
     },
     "Bulgarian League": {
       "n": 1,
@@ -693,8 +693,29 @@
       "l": 1,
       "profit": 0.6,
       "win_pct": 75.0
+    },
+    "Finland League": {
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "profit": 0.2,
+      "win_pct": 100.0
+    },
+    "English FA Cup": {
+      "n": 22,
+      "w": 13,
+      "l": 9,
+      "profit": 1.4,
+      "win_pct": 59.1
+    },
+    "Portuguese Cup": {
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "profit": 0.3,
+      "win_pct": 100.0
     }
   },
-  "pending": 79,
-  "settled_total": 958
+  "pending": 48,
+  "settled_total": 1891
 }

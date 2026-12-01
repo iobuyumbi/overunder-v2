@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-11-30 12:59:07",
+  "computed_at": "2026-12-01 20:23:22",
   "window_days": 30,
   "min_picks": 6,
   "leagues": {
@@ -307,13 +307,13 @@
     },
     "norwegian tippeligaen": {
       "over": {
-        "n": 7,
+        "n": 8,
         "w": 5,
-        "l": 2,
-        "profit": 0.9,
-        "win_pct": 71.4,
+        "l": 3,
+        "profit": 0.6,
+        "win_pct": 62.5,
         "baseline": 72.0,
-        "dev_pct": -0.6,
+        "dev_pct": -9.5,
         "caution_reasons": [],
         "caution": false
       },
@@ -588,6 +588,28 @@
         "dev_pct": 12.0,
         "caution_reasons": [],
         "caution": false
+      },
+      "over15": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 90.0,
+        "dev_pct": 10.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
       }
     },
     "mls": {
@@ -731,21 +753,21 @@
         "caution": false
       },
       "home_dw": {
-        "n": 3,
-        "w": 2,
+        "n": 4,
+        "w": 3,
         "l": 1,
-        "profit": 0.3,
-        "win_pct": 66.7,
+        "profit": 0.6,
+        "win_pct": 75.0,
         "baseline": 88.0,
-        "dev_pct": -21.3,
+        "dev_pct": -13.0,
         "caution_reasons": [],
         "caution": false
       },
       "home_sc": {
-        "n": 4,
-        "w": 4,
+        "n": 5,
+        "w": 5,
         "l": 0,
-        "profit": 1.2,
+        "profit": 1.5,
         "win_pct": 100.0,
         "baseline": 85.0,
         "dev_pct": 15.0,
@@ -1439,17 +1461,17 @@
     },
     "ryman premier": {
       "over": {
-        "n": 11,
-        "w": 3,
+        "n": 12,
+        "w": 4,
         "l": 8,
-        "profit": -1.5,
-        "win_pct": 27.3,
+        "profit": -1.2,
+        "win_pct": 33.3,
         "baseline": 72.0,
-        "dev_pct": -44.7,
+        "dev_pct": -38.7,
         "caution_reasons": [
-          "unprofitable (profit -1.50u on 11 picks)",
-          "win-rate deviates 44.7pp below our  72.0% target for over (actual 27.3%) -- doesn't go with our picks well",
-          "win-rate 27.3% is below the 55% absolute caution floor"
+          "unprofitable (profit -1.20u on 12 picks)",
+          "win-rate deviates 38.7pp below our  72.0% target for over (actual 33.3%) -- doesn't go with our picks well",
+          "win-rate 33.3% is below the 55% absolute caution floor"
         ],
         "caution": true
       },
@@ -1487,13 +1509,13 @@
         "caution": false
       },
       "away_sc": {
-        "n": 9,
-        "w": 6,
+        "n": 10,
+        "w": 7,
         "l": 3,
-        "profit": 0.9,
-        "win_pct": 66.7,
+        "profit": 1.2,
+        "win_pct": 70.0,
         "baseline": 83.0,
-        "dev_pct": -16.3,
+        "dev_pct": -13.0,
         "caution_reasons": [],
         "caution": false
       },
@@ -1791,24 +1813,24 @@
     },
     "unibond premier": {
       "over": {
+        "n": 11,
+        "w": 10,
+        "l": 1,
+        "profit": 2.7,
+        "win_pct": 90.9,
+        "baseline": 72.0,
+        "dev_pct": 18.9,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
         "n": 10,
         "w": 9,
         "l": 1,
         "profit": 2.4,
         "win_pct": 90.0,
-        "baseline": 72.0,
-        "dev_pct": 18.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 9,
-        "w": 8,
-        "l": 1,
-        "profit": 2.1,
-        "win_pct": 88.9,
         "baseline": 90.0,
-        "dev_pct": -1.1,
+        "dev_pct": 0.0,
         "caution_reasons": [],
         "caution": false
       },
@@ -2902,13 +2924,13 @@
         "caution": false
       },
       "home_dw": {
-        "n": 6,
-        "w": 5,
+        "n": 7,
+        "w": 6,
         "l": 1,
-        "profit": 1.2,
-        "win_pct": 83.3,
+        "profit": 1.5,
+        "win_pct": 85.7,
         "baseline": 88.0,
-        "dev_pct": -4.7,
+        "dev_pct": -2.3,
         "caution_reasons": [],
         "caution": false
       },
