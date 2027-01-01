@@ -1,319 +1,14 @@
 {
-  "computed_at": "2026-12-28 10:49:40",
+  "computed_at": "2027-01-01 10:40:20",
   "window_days": 30,
   "min_picks": 6,
   "leagues": {
-    "southern league premier": {
-      "home_dw": {
-        "n": 2,
-        "w": 1,
-        "l": 1,
-        "profit": 0.0,
-        "win_pct": 50.0,
-        "baseline": 88.0,
-        "dev_pct": -38.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 11,
-        "w": 9,
-        "l": 2,
-        "profit": 2.1,
-        "win_pct": 81.8,
-        "baseline": 85.0,
-        "dev_pct": -3.2,
-        "caution_reasons": [],
-        "caution": false
-      },
+    "german cup": {
       "away_sc": {
-        "n": 4,
-        "w": 4,
-        "l": 0,
-        "profit": 1.2,
-        "win_pct": 100.0,
-        "baseline": 83.0,
-        "dev_pct": 17.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 3,
-        "w": 2,
-        "l": 1,
-        "profit": 0.3,
-        "win_pct": 66.7,
-        "baseline": 72.0,
-        "dev_pct": -5.3,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 7,
-        "w": 6,
-        "l": 1,
-        "profit": 1.5,
-        "win_pct": 85.7,
-        "baseline": 90.0,
-        "dev_pct": -4.3,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "scottish lowland league": {
-      "home": {
-        "n": 2,
-        "w": 1,
-        "l": 1,
-        "profit": 0.0,
-        "win_pct": 50.0,
-        "baseline": 62.0,
-        "dev_pct": -12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
         "n": 2,
         "w": 2,
         "l": 0,
         "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 5,
-        "w": 5,
-        "l": 0,
-        "profit": 1.5,
-        "win_pct": 100.0,
-        "baseline": 72.0,
-        "dev_pct": 28.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 90.0,
-        "dev_pct": 10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 2,
-        "w": 0,
-        "l": 2,
-        "profit": -0.5,
-        "win_pct": 0.0,
-        "baseline": 83.0,
-        "dev_pct": -83.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_dw": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "unibond premier": {
-      "home": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 62.0,
-        "dev_pct": 38.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_dw": {
-        "n": 4,
-        "w": 4,
-        "l": 0,
-        "profit": 1.2,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 10,
-        "w": 8,
-        "l": 2,
-        "profit": 1.8,
-        "win_pct": 80.0,
-        "baseline": 85.0,
-        "dev_pct": -5.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 12,
-        "w": 8,
-        "l": 4,
-        "profit": 1.2,
-        "win_pct": 66.7,
-        "baseline": 72.0,
-        "dev_pct": -5.3,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 10,
-        "w": 9,
-        "l": 1,
-        "profit": 2.4,
-        "win_pct": 90.0,
-        "baseline": 90.0,
-        "dev_pct": 0.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 7,
-        "w": 6,
-        "l": 1,
-        "profit": 1.4,
-        "win_pct": 85.7,
-        "baseline": 83.0,
-        "dev_pct": 2.7,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "btts": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 65.0,
-        "dev_pct": 35.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "football conference south": {
-      "over": {
-        "n": 3,
-        "w": 2,
-        "l": 1,
-        "profit": 0.3,
-        "win_pct": 66.7,
-        "baseline": 72.0,
-        "dev_pct": -5.3,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 3,
-        "w": 3,
-        "l": 0,
-        "profit": 0.9,
-        "win_pct": 100.0,
-        "baseline": 90.0,
-        "dev_pct": 10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 5,
-        "w": 4,
-        "l": 1,
-        "profit": 0.7,
-        "win_pct": 80.0,
-        "baseline": 83.0,
-        "dev_pct": -3.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 8,
-        "w": 8,
-        "l": 0,
-        "profit": 2.4,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 62.0,
-        "dev_pct": 38.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_dw": {
-        "n": 4,
-        "w": 3,
-        "l": 1,
-        "profit": 0.6,
-        "win_pct": 75.0,
-        "baseline": 88.0,
-        "dev_pct": -13.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "scottish fa cup": {
-      "over15": {
-        "n": 3,
-        "w": 3,
-        "l": 0,
-        "profit": 0.9,
-        "win_pct": 100.0,
-        "baseline": 90.0,
-        "dev_pct": 10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "btts": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 65.0,
-        "dev_pct": 35.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 3,
-        "w": 3,
-        "l": 0,
-        "profit": 0.9,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 4,
-        "w": 4,
-        "l": 0,
-        "profit": 1.1,
         "win_pct": 100.0,
         "baseline": 83.0,
         "dev_pct": 17.0,
@@ -331,131 +26,19 @@
         "caution_reasons": [],
         "caution": false
       },
-      "home": {
-        "n": 1,
-        "w": 0,
-        "l": 1,
-        "profit": -0.3,
-        "win_pct": 0.0,
-        "baseline": 62.0,
-        "dev_pct": -62.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_dw": {
-        "n": 1,
-        "w": 0,
-        "l": 1,
-        "profit": -0.3,
-        "win_pct": 0.0,
-        "baseline": 88.0,
-        "dev_pct": -88.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "football conference north": {
-      "btts": {
-        "n": 2,
-        "w": 1,
-        "l": 1,
-        "profit": -0.1,
-        "win_pct": 50.0,
-        "baseline": 65.0,
-        "dev_pct": -15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 5,
-        "w": 3,
-        "l": 2,
-        "profit": 0.3,
-        "win_pct": 60.0,
-        "baseline": 85.0,
-        "dev_pct": -25.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 7,
-        "w": 6,
-        "l": 1,
-        "profit": 1.3,
-        "win_pct": 85.7,
-        "baseline": 83.0,
-        "dev_pct": 2.7,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 72.0,
-        "dev_pct": 28.0,
-        "caution_reasons": [],
-        "caution": false
-      },
       "over15": {
-        "n": 2,
-        "w": 2,
+        "n": 1,
+        "w": 1,
         "l": 0,
-        "profit": 0.6,
+        "profit": 0.3,
         "win_pct": 100.0,
         "baseline": 90.0,
         "dev_pct": 10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_dw": {
-        "n": 7,
-        "w": 5,
-        "l": 2,
-        "profit": 0.9,
-        "win_pct": 71.4,
-        "baseline": 88.0,
-        "dev_pct": -16.6,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 62.0,
-        "dev_pct": 38.0,
         "caution_reasons": [],
         "caution": false
       }
     },
     "mls": {
-      "home_sc": {
-        "n": 3,
-        "w": 3,
-        "l": 0,
-        "profit": 0.9,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 1,
-        "w": 0,
-        "l": 1,
-        "profit": -0.3,
-        "win_pct": 0.0,
-        "baseline": 90.0,
-        "dev_pct": -90.0,
-        "caution_reasons": [],
-        "caution": false
-      },
       "away_sc": {
         "n": 2,
         "w": 1,
@@ -488,573 +71,6 @@
         "dev_pct": 12.0,
         "caution_reasons": [],
         "caution": false
-      }
-    },
-    "netherlands league": {
-      "over": {
-        "n": 4,
-        "w": 2,
-        "l": 2,
-        "profit": 0.0,
-        "win_pct": 50.0,
-        "baseline": 72.0,
-        "dev_pct": -22.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 8,
-        "w": 7,
-        "l": 1,
-        "profit": 1.8,
-        "win_pct": 87.5,
-        "baseline": 90.0,
-        "dev_pct": -2.5,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "btts": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 65.0,
-        "dev_pct": 35.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 8,
-        "w": 8,
-        "l": 0,
-        "profit": 2.4,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 10,
-        "w": 7,
-        "l": 3,
-        "profit": 1.2,
-        "win_pct": 70.0,
-        "baseline": 83.0,
-        "dev_pct": -13.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_dw": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "norwegian tippeligaen": {
-      "over": {
-        "n": 7,
-        "w": 4,
-        "l": 3,
-        "profit": 0.3,
-        "win_pct": 57.1,
-        "baseline": 72.0,
-        "dev_pct": -14.9,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 9,
-        "w": 9,
-        "l": 0,
-        "profit": 2.7,
-        "win_pct": 100.0,
-        "baseline": 90.0,
-        "dev_pct": 10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 5,
-        "w": 4,
-        "l": 1,
-        "profit": 0.9,
-        "win_pct": 80.0,
-        "baseline": 85.0,
-        "dev_pct": -5.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "btts": {
-        "n": 2,
-        "w": 0,
-        "l": 2,
-        "profit": -0.4,
-        "win_pct": 0.0,
-        "baseline": 65.0,
-        "dev_pct": -65.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 5,
-        "w": 4,
-        "l": 1,
-        "profit": 1.0,
-        "win_pct": 80.0,
-        "baseline": 83.0,
-        "dev_pct": -3.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "scottish highland league": {
-      "over": {
-        "n": 8,
-        "w": 5,
-        "l": 3,
-        "profit": 0.6,
-        "win_pct": 62.5,
-        "baseline": 72.0,
-        "dev_pct": -9.5,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 9,
-        "w": 8,
-        "l": 1,
-        "profit": 2.1,
-        "win_pct": 88.9,
-        "baseline": 90.0,
-        "dev_pct": -1.1,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 7,
-        "w": 6,
-        "l": 1,
-        "profit": 1.5,
-        "win_pct": 85.7,
-        "baseline": 83.0,
-        "dev_pct": 2.7,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_dw": {
-        "n": 4,
-        "w": 3,
-        "l": 1,
-        "profit": 0.6,
-        "win_pct": 75.0,
-        "baseline": 88.0,
-        "dev_pct": -13.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 8,
-        "w": 5,
-        "l": 3,
-        "profit": 0.6,
-        "win_pct": 62.5,
-        "baseline": 85.0,
-        "dev_pct": -22.5,
-        "caution_reasons": [
-          "win-rate deviates 22.5pp below our  85.0% target for home_sc (actual 62.5%) -- doesn't go with our picks well"
-        ],
-        "caution": true
-      }
-    },
-    "swiss super league": {
-      "over": {
-        "n": 6,
-        "w": 4,
-        "l": 2,
-        "profit": 0.6,
-        "win_pct": 66.7,
-        "baseline": 72.0,
-        "dev_pct": -5.3,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 5,
-        "w": 4,
-        "l": 1,
-        "profit": 0.9,
-        "win_pct": 80.0,
-        "baseline": 90.0,
-        "dev_pct": -10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 83.0,
-        "dev_pct": 17.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "btts": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.2,
-        "win_pct": 100.0,
-        "baseline": 65.0,
-        "dev_pct": 35.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "football league two": {
-      "over": {
-        "n": 4,
-        "w": 3,
-        "l": 1,
-        "profit": 0.6,
-        "win_pct": 75.0,
-        "baseline": 72.0,
-        "dev_pct": 3.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 3,
-        "w": 3,
-        "l": 0,
-        "profit": 0.9,
-        "win_pct": 100.0,
-        "baseline": 90.0,
-        "dev_pct": 10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_dw": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 6,
-        "w": 4,
-        "l": 2,
-        "profit": 0.6,
-        "win_pct": 66.7,
-        "baseline": 85.0,
-        "dev_pct": -18.3,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 4,
-        "w": 4,
-        "l": 0,
-        "profit": 1.1,
-        "win_pct": 100.0,
-        "baseline": 83.0,
-        "dev_pct": 17.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 62.0,
-        "dev_pct": 38.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "welsh premier": {
-      "over": {
-        "n": 2,
-        "w": 1,
-        "l": 1,
-        "profit": 0.0,
-        "win_pct": 50.0,
-        "baseline": 72.0,
-        "dev_pct": -22.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 62.0,
-        "dev_pct": 38.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_dw": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 90.0,
-        "dev_pct": 10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 5,
-        "w": 5,
-        "l": 0,
-        "profit": 1.4,
-        "win_pct": 100.0,
-        "baseline": 83.0,
-        "dev_pct": 17.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "ryman premier": {
-      "over": {
-        "n": 9,
-        "w": 4,
-        "l": 5,
-        "profit": -0.3,
-        "win_pct": 44.4,
-        "baseline": 72.0,
-        "dev_pct": -27.6,
-        "caution_reasons": [
-          "unprofitable (profit -0.30u on 9 picks)",
-          "win-rate deviates 27.6pp below our  72.0% target for over (actual 44.4%) -- doesn't go with our picks well",
-          "win-rate 44.4% is below the 55% absolute caution floor"
-        ],
-        "caution": true
-      },
-      "over15": {
-        "n": 8,
-        "w": 7,
-        "l": 1,
-        "profit": 1.8,
-        "win_pct": 87.5,
-        "baseline": 90.0,
-        "dev_pct": -2.5,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 7,
-        "w": 5,
-        "l": 2,
-        "profit": 0.9,
-        "win_pct": 71.4,
-        "baseline": 85.0,
-        "dev_pct": -13.6,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 10,
-        "w": 6,
-        "l": 4,
-        "profit": 0.6,
-        "win_pct": 60.0,
-        "baseline": 83.0,
-        "dev_pct": -23.0,
-        "caution_reasons": [
-          "win-rate deviates 23.0pp below our  83.0% target for away_sc (actual 60.0%) -- doesn't go with our picks well"
-        ],
-        "caution": true
-      },
-      "btts": {
-        "n": 1,
-        "w": 0,
-        "l": 1,
-        "profit": -0.2,
-        "win_pct": 0.0,
-        "baseline": 65.0,
-        "dev_pct": -65.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "spanish la liga": {
-      "over15": {
-        "n": 3,
-        "w": 3,
-        "l": 0,
-        "profit": 0.9,
-        "win_pct": 100.0,
-        "baseline": 90.0,
-        "dev_pct": 10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 5,
-        "w": 4,
-        "l": 1,
-        "profit": 0.9,
-        "win_pct": 80.0,
-        "baseline": 85.0,
-        "dev_pct": -5.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 7,
-        "w": 6,
-        "l": 1,
-        "profit": 1.6,
-        "win_pct": 85.7,
-        "baseline": 83.0,
-        "dev_pct": 2.7,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 3,
-        "w": 3,
-        "l": 0,
-        "profit": 0.9,
-        "win_pct": 100.0,
-        "baseline": 72.0,
-        "dev_pct": 28.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "israeli league": {
-      "home": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 62.0,
-        "dev_pct": 38.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_dw": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 90.0,
-        "dev_pct": 10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 2,
-        "w": 1,
-        "l": 1,
-        "profit": 0.0,
-        "win_pct": 50.0,
-        "baseline": 85.0,
-        "dev_pct": -35.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 1,
-        "w": 0,
-        "l": 1,
-        "profit": -0.3,
-        "win_pct": 0.0,
-        "baseline": 83.0,
-        "dev_pct": -83.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "czech liga": {
-      "home_dw": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 1,
-        "w": 0,
-        "l": 1,
-        "profit": -0.3,
-        "win_pct": 0.0,
-        "baseline": 83.0,
-        "dev_pct": -83.0,
-        "caution_reasons": [],
-        "caution": false
       },
       "home_sc": {
         "n": 1,
@@ -1064,1089 +80,11 @@
         "win_pct": 100.0,
         "baseline": 85.0,
         "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "national league": {
-      "home_dw": {
-        "n": 3,
-        "w": 3,
-        "l": 0,
-        "profit": 0.9,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 9,
-        "w": 8,
-        "l": 1,
-        "profit": 1.9,
-        "win_pct": 88.9,
-        "baseline": 83.0,
-        "dev_pct": 5.9,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 11,
-        "w": 6,
-        "l": 5,
-        "profit": 0.3,
-        "win_pct": 54.5,
-        "baseline": 72.0,
-        "dev_pct": -17.5,
-        "caution_reasons": [
-          "win-rate 54.5% is below the 55% absolute caution floor"
-        ],
-        "caution": true
-      },
-      "over15": {
-        "n": 10,
-        "w": 8,
-        "l": 2,
-        "profit": 1.8,
-        "win_pct": 80.0,
-        "baseline": 90.0,
-        "dev_pct": -10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 9,
-        "w": 9,
-        "l": 0,
-        "profit": 2.7,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "btts": {
-        "n": 1,
-        "w": 0,
-        "l": 1,
-        "profit": -0.2,
-        "win_pct": 0.0,
-        "baseline": 65.0,
-        "dev_pct": -65.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "portuguese liga": {
-      "home_dw": {
-        "n": 3,
-        "w": 3,
-        "l": 0,
-        "profit": 0.9,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 62.0,
-        "dev_pct": 38.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "belgium league": {
-      "home_dw": {
-        "n": 3,
-        "w": 2,
-        "l": 1,
-        "profit": 0.3,
-        "win_pct": 66.7,
-        "baseline": 88.0,
-        "dev_pct": -21.3,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 4,
-        "w": 4,
-        "l": 0,
-        "profit": 1.2,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 83.0,
-        "dev_pct": 17.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 72.0,
-        "dev_pct": 28.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 90.0,
-        "dev_pct": 10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 62.0,
-        "dev_pct": 38.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "german bundesliga 2": {
-      "home_dw": {
-        "n": 5,
-        "w": 5,
-        "l": 0,
-        "profit": 1.5,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home": {
-        "n": 2,
-        "w": 1,
-        "l": 1,
-        "profit": 0.0,
-        "win_pct": 50.0,
-        "baseline": 62.0,
-        "dev_pct": -12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 1,
-        "w": 0,
-        "l": 1,
-        "profit": -0.3,
-        "win_pct": 0.0,
-        "baseline": 72.0,
-        "dev_pct": -72.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 1,
-        "w": 0,
-        "l": 1,
-        "profit": -0.3,
-        "win_pct": 0.0,
-        "baseline": 90.0,
-        "dev_pct": -90.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 83.0,
-        "dev_pct": 17.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "italian serie a": {
-      "home_dw": {
-        "n": 2,
-        "w": 1,
-        "l": 1,
-        "profit": 0.0,
-        "win_pct": 50.0,
-        "baseline": 88.0,
-        "dev_pct": -38.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 2,
-        "w": 1,
-        "l": 1,
-        "profit": 0.0,
-        "win_pct": 50.0,
-        "baseline": 83.0,
-        "dev_pct": -33.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 3,
-        "w": 2,
-        "l": 1,
-        "profit": 0.3,
-        "win_pct": 66.7,
-        "baseline": 72.0,
-        "dev_pct": -5.3,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 5,
-        "w": 3,
-        "l": 2,
-        "profit": 0.3,
-        "win_pct": 60.0,
-        "baseline": 90.0,
-        "dev_pct": -30.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 3,
-        "w": 3,
-        "l": 0,
-        "profit": 0.9,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home": {
-        "n": 1,
-        "w": 0,
-        "l": 1,
-        "profit": -0.3,
-        "win_pct": 0.0,
-        "baseline": 62.0,
-        "dev_pct": -62.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "football league one": {
-      "home_dw": {
-        "n": 6,
-        "w": 4,
-        "l": 2,
-        "profit": 0.6,
-        "win_pct": 66.7,
-        "baseline": 88.0,
-        "dev_pct": -21.3,
-        "caution_reasons": [
-          "win-rate deviates 21.3pp below our  88.0% target for home_dw (actual 66.7%) -- doesn't go with our picks well"
-        ],
-        "caution": true
-      },
-      "home_sc": {
-        "n": 5,
-        "w": 5,
-        "l": 0,
-        "profit": 1.5,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 6,
-        "w": 5,
-        "l": 1,
-        "profit": 1.2,
-        "win_pct": 83.3,
-        "baseline": 83.0,
-        "dev_pct": 0.3,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 62.0,
-        "dev_pct": 38.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "football league championship": {
-      "home_sc": {
-        "n": 9,
-        "w": 8,
-        "l": 1,
-        "profit": 2.1,
-        "win_pct": 88.9,
-        "baseline": 85.0,
-        "dev_pct": 3.9,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 5,
-        "w": 4,
-        "l": 1,
-        "profit": 0.8,
-        "win_pct": 80.0,
-        "baseline": 83.0,
-        "dev_pct": -3.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_dw": {
-        "n": 5,
-        "w": 5,
-        "l": 0,
-        "profit": 1.5,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home": {
-        "n": 2,
-        "w": 1,
-        "l": 1,
-        "profit": 0.0,
-        "win_pct": 50.0,
-        "baseline": 62.0,
-        "dev_pct": -12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 1,
-        "w": 0,
-        "l": 1,
-        "profit": -0.3,
-        "win_pct": 0.0,
-        "baseline": 72.0,
-        "dev_pct": -72.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 1,
-        "w": 0,
-        "l": 1,
-        "profit": -0.3,
-        "win_pct": 0.0,
-        "baseline": 90.0,
-        "dev_pct": -90.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "greek super league": {
-      "home_sc": {
-        "n": 3,
-        "w": 3,
-        "l": 0,
-        "profit": 0.9,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 72.0,
-        "dev_pct": 28.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 90.0,
-        "dev_pct": 10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.4,
-        "win_pct": 100.0,
-        "baseline": 83.0,
-        "dev_pct": 17.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home": {
-        "n": 4,
-        "w": 4,
-        "l": 0,
-        "profit": 1.2,
-        "win_pct": 100.0,
-        "baseline": 62.0,
-        "dev_pct": 38.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_dw": {
-        "n": 5,
-        "w": 5,
-        "l": 0,
-        "profit": 1.5,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "german bundesliga": {
-      "away_sc": {
-        "n": 6,
-        "w": 4,
-        "l": 2,
-        "profit": 0.5,
-        "win_pct": 66.7,
-        "baseline": 83.0,
-        "dev_pct": -16.3,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 8,
-        "w": 6,
-        "l": 2,
-        "profit": 1.2,
-        "win_pct": 75.0,
-        "baseline": 72.0,
-        "dev_pct": 3.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 8,
-        "w": 8,
-        "l": 0,
-        "profit": 2.4,
-        "win_pct": 100.0,
-        "baseline": 90.0,
-        "dev_pct": 10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 9,
-        "w": 9,
-        "l": 0,
-        "profit": 2.7,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 62.0,
-        "dev_pct": 38.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_dw": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "btts": {
-        "n": 2,
-        "w": 1,
-        "l": 1,
-        "profit": 0.1,
-        "win_pct": 50.0,
-        "baseline": 65.0,
-        "dev_pct": -15.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "austrian bundesliga": {
-      "away_sc": {
-        "n": 2,
-        "w": 1,
-        "l": 1,
-        "profit": 0.0,
-        "win_pct": 50.0,
-        "baseline": 83.0,
-        "dev_pct": -33.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 3,
-        "w": 1,
-        "l": 2,
-        "profit": -0.3,
-        "win_pct": 33.3,
-        "baseline": 72.0,
-        "dev_pct": -38.7,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 3,
-        "w": 2,
-        "l": 1,
-        "profit": 0.3,
-        "win_pct": 66.7,
-        "baseline": 90.0,
-        "dev_pct": -23.3,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 1,
-        "w": 0,
-        "l": 1,
-        "profit": -0.3,
-        "win_pct": 0.0,
-        "baseline": 85.0,
-        "dev_pct": -85.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home": {
-        "n": 1,
-        "w": 0,
-        "l": 1,
-        "profit": -0.3,
-        "win_pct": 0.0,
-        "baseline": 62.0,
-        "dev_pct": -62.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_dw": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "northern irish premier league": {
-      "away_sc": {
-        "n": 2,
-        "w": 1,
-        "l": 1,
-        "profit": 0.0,
-        "win_pct": 50.0,
-        "baseline": 83.0,
-        "dev_pct": -33.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 72.0,
-        "dev_pct": 28.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 90.0,
-        "dev_pct": 10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_dw": {
-        "n": 3,
-        "w": 3,
-        "l": 0,
-        "profit": 0.9,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 3,
-        "w": 3,
-        "l": 0,
-        "profit": 0.9,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "belarus league": {
-      "away_sc": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 83.0,
-        "dev_pct": 17.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "spanish segunda": {
-      "away_sc": {
-        "n": 5,
-        "w": 1,
-        "l": 4,
-        "profit": -0.7,
-        "win_pct": 20.0,
-        "baseline": 83.0,
-        "dev_pct": -63.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 4,
-        "w": 3,
-        "l": 1,
-        "profit": 0.6,
-        "win_pct": 75.0,
-        "baseline": 85.0,
-        "dev_pct": -10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 72.0,
-        "dev_pct": 28.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 90.0,
-        "dev_pct": 10.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "hungarian league": {
-      "home": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 62.0,
-        "dev_pct": 38.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_dw": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 72.0,
-        "dev_pct": 28.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 90.0,
-        "dev_pct": 10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 3,
-        "w": 3,
-        "l": 0,
-        "profit": 0.8,
-        "win_pct": 100.0,
-        "baseline": 83.0,
-        "dev_pct": 17.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "premier league": {
-      "home": {
-        "n": 1,
-        "w": 0,
-        "l": 1,
-        "profit": -0.3,
-        "win_pct": 0.0,
-        "baseline": 62.0,
-        "dev_pct": -62.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_dw": {
-        "n": 4,
-        "w": 2,
-        "l": 2,
-        "profit": 0.0,
-        "win_pct": 50.0,
-        "baseline": 88.0,
-        "dev_pct": -38.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 3,
-        "w": 2,
-        "l": 1,
-        "profit": 0.2,
-        "win_pct": 66.7,
-        "baseline": 83.0,
-        "dev_pct": -16.3,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 4,
-        "w": 2,
-        "l": 2,
-        "profit": 0.0,
-        "win_pct": 50.0,
-        "baseline": 72.0,
-        "dev_pct": -22.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 3,
-        "w": 3,
-        "l": 0,
-        "profit": 0.9,
-        "win_pct": 100.0,
-        "baseline": 90.0,
-        "dev_pct": 10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 3,
-        "w": 2,
-        "l": 1,
-        "profit": 0.3,
-        "win_pct": 66.7,
-        "baseline": 85.0,
-        "dev_pct": -18.3,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "serbian league": {
-      "home_dw": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "romanian liga 1": {
-      "home_dw": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 83.0,
-        "dev_pct": 17.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "korean k-league 2": {
-      "home_dw": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 83.0,
-        "dev_pct": 17.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "turkish super lig": {
-      "home_sc": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 72.0,
-        "dev_pct": 28.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over15": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 90.0,
-        "dev_pct": 10.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home": {
-        "n": 1,
-        "w": 0,
-        "l": 1,
-        "profit": -0.3,
-        "win_pct": 0.0,
-        "baseline": 62.0,
-        "dev_pct": -62.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_dw": {
-        "n": 2,
-        "w": 1,
-        "l": 1,
-        "profit": 0.0,
-        "win_pct": 50.0,
-        "baseline": 88.0,
-        "dev_pct": -38.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 3,
-        "w": 2,
-        "l": 1,
-        "profit": 0.3,
-        "win_pct": 66.7,
-        "baseline": 83.0,
-        "dev_pct": -16.3,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "japanese j2 league": {
-      "home_sc": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 83.0,
-        "dev_pct": 17.0,
         "caution_reasons": [],
         "caution": false
       }
     },
     "scottish premier": {
-      "home_sc": {
-        "n": 5,
-        "w": 5,
-        "l": 0,
-        "profit": 1.5,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
-        "caution_reasons": [],
-        "caution": false
-      },
       "over": {
         "n": 5,
         "w": 4,
@@ -2159,61 +97,46 @@
         "caution": false
       },
       "over15": {
+        "n": 6,
+        "w": 5,
+        "l": 1,
+        "profit": 1.2,
+        "win_pct": 83.3,
+        "baseline": 90.0,
+        "dev_pct": -6.7,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
         "n": 5,
         "w": 5,
         "l": 0,
         "profit": 1.5,
         "win_pct": 100.0,
-        "baseline": 90.0,
-        "dev_pct": 10.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
         "caution_reasons": [],
         "caution": false
       },
       "away_sc": {
-        "n": 7,
-        "w": 5,
-        "l": 2,
+        "n": 9,
+        "w": 6,
+        "l": 3,
         "profit": 0.9,
-        "win_pct": 71.4,
+        "win_pct": 66.7,
         "baseline": 83.0,
-        "dev_pct": -11.6,
+        "dev_pct": -16.3,
         "caution_reasons": [],
         "caution": false
       },
       "home_dw": {
-        "n": 1,
-        "w": 1,
+        "n": 2,
+        "w": 2,
         "l": 0,
-        "profit": 0.3,
+        "profit": 0.6,
         "win_pct": 100.0,
         "baseline": 88.0,
         "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "russian premier": {
-      "away_sc": {
-        "n": 1,
-        "w": 0,
-        "l": 1,
-        "profit": -0.2,
-        "win_pct": 0.0,
-        "baseline": 83.0,
-        "dev_pct": -83.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "ukrainian league": {
-      "away_sc": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
-        "win_pct": 100.0,
-        "baseline": 83.0,
-        "dev_pct": 17.0,
         "caution_reasons": [],
         "caution": false
       },
@@ -2227,47 +150,36 @@
         "dev_pct": 38.0,
         "caution_reasons": [],
         "caution": false
-      },
-      "home_dw": {
-        "n": 3,
-        "w": 3,
-        "l": 0,
-        "profit": 0.9,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
+      }
+    },
+    "spanish la liga": {
+      "away_sc": {
+        "n": 6,
+        "w": 5,
+        "l": 1,
+        "profit": 1.3,
+        "win_pct": 83.3,
+        "baseline": 83.0,
+        "dev_pct": 0.3,
         "caution_reasons": [],
         "caution": false
       },
       "home_sc": {
-        "n": 2,
-        "w": 2,
+        "n": 3,
+        "w": 3,
         "l": 0,
-        "profit": 0.6,
+        "profit": 0.9,
         "win_pct": 100.0,
         "baseline": 85.0,
         "dev_pct": 15.0,
         "caution_reasons": [],
         "caution": false
-      }
-    },
-    "german cup": {
-      "away_sc": {
+      },
+      "over": {
         "n": 3,
         "w": 3,
         "l": 0,
         "profit": 0.9,
-        "win_pct": 100.0,
-        "baseline": 83.0,
-        "dev_pct": 17.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "over": {
-        "n": 1,
-        "w": 1,
-        "l": 0,
-        "profit": 0.3,
         "win_pct": 100.0,
         "baseline": 72.0,
         "dev_pct": 28.0,
@@ -2275,59 +187,13 @@
         "caution": false
       },
       "over15": {
-        "n": 1,
-        "w": 1,
+        "n": 2,
+        "w": 2,
         "l": 0,
-        "profit": 0.3,
+        "profit": 0.6,
         "win_pct": 100.0,
         "baseline": 90.0,
         "dev_pct": 10.0,
-        "caution_reasons": [],
-        "caution": false
-      }
-    },
-    "scottish championship": {
-      "home_dw": {
-        "n": 4,
-        "w": 4,
-        "l": 0,
-        "profit": 1.2,
-        "win_pct": 100.0,
-        "baseline": 88.0,
-        "dev_pct": 12.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "away_sc": {
-        "n": 2,
-        "w": 1,
-        "l": 1,
-        "profit": 0.0,
-        "win_pct": 50.0,
-        "baseline": 83.0,
-        "dev_pct": -33.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 62.0,
-        "dev_pct": 38.0,
-        "caution_reasons": [],
-        "caution": false
-      },
-      "home_sc": {
-        "n": 2,
-        "w": 2,
-        "l": 0,
-        "profit": 0.6,
-        "win_pct": 100.0,
-        "baseline": 85.0,
-        "dev_pct": 15.0,
         "caution_reasons": [],
         "caution": false
       }
@@ -2439,6 +305,142 @@
         "caution": false
       }
     },
+    "premier league": {
+      "over": {
+        "n": 3,
+        "w": 2,
+        "l": 1,
+        "profit": 0.3,
+        "win_pct": 66.7,
+        "baseline": 72.0,
+        "dev_pct": -5.3,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 3,
+        "w": 2,
+        "l": 1,
+        "profit": 0.3,
+        "win_pct": 66.7,
+        "baseline": 88.0,
+        "dev_pct": -21.3,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 3,
+        "w": 2,
+        "l": 1,
+        "profit": 0.3,
+        "win_pct": 66.7,
+        "baseline": 85.0,
+        "dev_pct": -18.3,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 90.0,
+        "dev_pct": 10.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 4,
+        "w": 2,
+        "l": 2,
+        "profit": -0.1,
+        "win_pct": 50.0,
+        "baseline": 83.0,
+        "dev_pct": -33.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "football conference north": {
+      "away_sc": {
+        "n": 6,
+        "w": 5,
+        "l": 1,
+        "profit": 1.0,
+        "win_pct": 83.3,
+        "baseline": 83.0,
+        "dev_pct": 0.3,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home": {
+        "n": 3,
+        "w": 3,
+        "l": 0,
+        "profit": 0.9,
+        "win_pct": 100.0,
+        "baseline": 62.0,
+        "dev_pct": 38.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 5,
+        "w": 4,
+        "l": 1,
+        "profit": 0.9,
+        "win_pct": 80.0,
+        "baseline": 88.0,
+        "dev_pct": -8.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 90.0,
+        "dev_pct": 10.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 4,
+        "w": 2,
+        "l": 2,
+        "profit": 0.0,
+        "win_pct": 50.0,
+        "baseline": 85.0,
+        "dev_pct": -35.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 72.0,
+        "dev_pct": 28.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "btts": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 65.0,
+        "dev_pct": -65.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
     "english fa cup": {
       "home_dw": {
         "n": 2,
@@ -2474,7 +476,301 @@
         "caution": false
       }
     },
-    "paraguay league clausura": {
+    "southern league premier": {
+      "over": {
+        "n": 3,
+        "w": 2,
+        "l": 1,
+        "profit": 0.3,
+        "win_pct": 66.7,
+        "baseline": 72.0,
+        "dev_pct": -5.3,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 7,
+        "w": 7,
+        "l": 0,
+        "profit": 2.1,
+        "win_pct": 100.0,
+        "baseline": 90.0,
+        "dev_pct": 10.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 9,
+        "w": 7,
+        "l": 2,
+        "profit": 1.5,
+        "win_pct": 77.8,
+        "baseline": 85.0,
+        "dev_pct": -7.2,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 3,
+        "w": 3,
+        "l": 0,
+        "profit": 0.9,
+        "win_pct": 100.0,
+        "baseline": 83.0,
+        "dev_pct": 17.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 88.0,
+        "dev_pct": -88.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "netherlands league": {
+      "over": {
+        "n": 2,
+        "w": 0,
+        "l": 2,
+        "profit": -0.6,
+        "win_pct": 0.0,
+        "baseline": 72.0,
+        "dev_pct": -72.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 5,
+        "w": 4,
+        "l": 1,
+        "profit": 0.9,
+        "win_pct": 80.0,
+        "baseline": 90.0,
+        "dev_pct": -10.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 5,
+        "w": 3,
+        "l": 2,
+        "profit": 0.3,
+        "win_pct": 60.0,
+        "baseline": 83.0,
+        "dev_pct": -23.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 6,
+        "w": 6,
+        "l": 0,
+        "profit": 1.8,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 88.0,
+        "dev_pct": 12.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "btts": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 65.0,
+        "dev_pct": 35.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "norwegian tippeligaen": {
+      "over": {
+        "n": 4,
+        "w": 3,
+        "l": 1,
+        "profit": 0.6,
+        "win_pct": 75.0,
+        "baseline": 72.0,
+        "dev_pct": 3.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 7,
+        "w": 7,
+        "l": 0,
+        "profit": 2.1,
+        "win_pct": 100.0,
+        "baseline": 90.0,
+        "dev_pct": 10.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 3,
+        "w": 2,
+        "l": 1,
+        "profit": 0.3,
+        "win_pct": 66.7,
+        "baseline": 85.0,
+        "dev_pct": -18.3,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 3,
+        "w": 3,
+        "l": 0,
+        "profit": 0.9,
+        "win_pct": 100.0,
+        "baseline": 83.0,
+        "dev_pct": 17.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "btts": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.2,
+        "win_pct": 0.0,
+        "baseline": 65.0,
+        "dev_pct": -65.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "national league": {
+      "over": {
+        "n": 12,
+        "w": 7,
+        "l": 5,
+        "profit": 0.6,
+        "win_pct": 58.3,
+        "baseline": 72.0,
+        "dev_pct": -13.7,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 11,
+        "w": 9,
+        "l": 2,
+        "profit": 2.1,
+        "win_pct": 81.8,
+        "baseline": 90.0,
+        "dev_pct": -8.2,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 10,
+        "w": 9,
+        "l": 1,
+        "profit": 2.0,
+        "win_pct": 90.0,
+        "baseline": 83.0,
+        "dev_pct": 7.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 14,
+        "w": 14,
+        "l": 0,
+        "profit": 4.2,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 88.0,
+        "dev_pct": 12.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "btts": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.2,
+        "win_pct": 0.0,
+        "baseline": 65.0,
+        "dev_pct": -65.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "german bundesliga 2": {
+      "over": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 72.0,
+        "dev_pct": -72.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 90.0,
+        "dev_pct": -90.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 83.0,
+        "dev_pct": 17.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 3,
+        "w": 3,
+        "l": 0,
+        "profit": 0.9,
+        "win_pct": 100.0,
+        "baseline": 88.0,
+        "dev_pct": 12.0,
+        "caution_reasons": [],
+        "caution": false
+      },
       "home_sc": {
         "n": 2,
         "w": 2,
@@ -2483,6 +779,291 @@
         "win_pct": 100.0,
         "baseline": 85.0,
         "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 62.0,
+        "dev_pct": -62.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "italian serie a": {
+      "over15": {
+        "n": 4,
+        "w": 2,
+        "l": 2,
+        "profit": 0.0,
+        "win_pct": 50.0,
+        "baseline": 90.0,
+        "dev_pct": -40.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 83.0,
+        "dev_pct": -83.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over": {
+        "n": 2,
+        "w": 1,
+        "l": 1,
+        "profit": 0.0,
+        "win_pct": 50.0,
+        "baseline": 72.0,
+        "dev_pct": -22.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 62.0,
+        "dev_pct": -62.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 88.0,
+        "dev_pct": -88.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "welsh premier": {
+      "home": {
+        "n": 3,
+        "w": 3,
+        "l": 0,
+        "profit": 0.9,
+        "win_pct": 100.0,
+        "baseline": 62.0,
+        "dev_pct": 38.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 3,
+        "w": 3,
+        "l": 0,
+        "profit": 0.9,
+        "win_pct": 100.0,
+        "baseline": 88.0,
+        "dev_pct": 12.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 72.0,
+        "dev_pct": -72.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 90.0,
+        "dev_pct": 10.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 5,
+        "w": 5,
+        "l": 0,
+        "profit": 1.4,
+        "win_pct": 100.0,
+        "baseline": 83.0,
+        "dev_pct": 17.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 3,
+        "w": 3,
+        "l": 0,
+        "profit": 0.9,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "german bundesliga": {
+      "home": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 62.0,
+        "dev_pct": 38.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 88.0,
+        "dev_pct": 12.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over": {
+        "n": 6,
+        "w": 4,
+        "l": 2,
+        "profit": 0.6,
+        "win_pct": 66.7,
+        "baseline": 72.0,
+        "dev_pct": -5.3,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 6,
+        "w": 6,
+        "l": 0,
+        "profit": 1.8,
+        "win_pct": 100.0,
+        "baseline": 90.0,
+        "dev_pct": 10.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 8,
+        "w": 8,
+        "l": 0,
+        "profit": 2.4,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "btts": {
+        "n": 2,
+        "w": 1,
+        "l": 1,
+        "profit": 0.1,
+        "win_pct": 50.0,
+        "baseline": 65.0,
+        "dev_pct": -15.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 5,
+        "w": 4,
+        "l": 1,
+        "profit": 0.8,
+        "win_pct": 80.0,
+        "baseline": 83.0,
+        "dev_pct": -3.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "scottish highland league": {
+      "home_dw": {
+        "n": 4,
+        "w": 3,
+        "l": 1,
+        "profit": 0.6,
+        "win_pct": 75.0,
+        "baseline": 88.0,
+        "dev_pct": -13.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 8,
+        "w": 5,
+        "l": 3,
+        "profit": 0.6,
+        "win_pct": 62.5,
+        "baseline": 85.0,
+        "dev_pct": -22.5,
+        "caution_reasons": [
+          "win-rate deviates 22.5pp below our  85.0% target for home_sc (actual 62.5%) -- doesn't go with our picks well"
+        ],
+        "caution": true
+      },
+      "over": {
+        "n": 8,
+        "w": 5,
+        "l": 3,
+        "profit": 0.6,
+        "win_pct": 62.5,
+        "baseline": 72.0,
+        "dev_pct": -9.5,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 9,
+        "w": 8,
+        "l": 1,
+        "profit": 2.1,
+        "win_pct": 88.9,
+        "baseline": 90.0,
+        "dev_pct": -1.1,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 6,
+        "w": 5,
+        "l": 1,
+        "profit": 1.2,
+        "win_pct": 83.3,
+        "baseline": 83.0,
+        "dev_pct": 0.3,
         "caution_reasons": [],
         "caution": false
       }
@@ -2507,6 +1088,19 @@
         "win_pct": 100.0,
         "baseline": 83.0,
         "dev_pct": 17.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "paraguay league clausura": {
+      "home_sc": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
         "caution_reasons": [],
         "caution": false
       }
@@ -2568,6 +1162,376 @@
         "caution": false
       }
     },
+    "scottish lowland league": {
+      "over": {
+        "n": 5,
+        "w": 5,
+        "l": 0,
+        "profit": 1.5,
+        "win_pct": 100.0,
+        "baseline": 72.0,
+        "dev_pct": 28.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 90.0,
+        "dev_pct": 10.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 2,
+        "w": 0,
+        "l": 2,
+        "profit": -0.5,
+        "win_pct": 0.0,
+        "baseline": 83.0,
+        "dev_pct": -83.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 62.0,
+        "dev_pct": -62.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 88.0,
+        "dev_pct": 12.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "unibond premier": {
+      "over": {
+        "n": 11,
+        "w": 7,
+        "l": 4,
+        "profit": 0.9,
+        "win_pct": 63.6,
+        "baseline": 72.0,
+        "dev_pct": -8.4,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 9,
+        "w": 8,
+        "l": 1,
+        "profit": 2.1,
+        "win_pct": 88.9,
+        "baseline": 90.0,
+        "dev_pct": -1.1,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 7,
+        "w": 6,
+        "l": 1,
+        "profit": 1.4,
+        "win_pct": 85.7,
+        "baseline": 83.0,
+        "dev_pct": 2.7,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 88.0,
+        "dev_pct": 12.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 9,
+        "w": 7,
+        "l": 2,
+        "profit": 1.5,
+        "win_pct": 77.8,
+        "baseline": 85.0,
+        "dev_pct": -7.2,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "btts": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 65.0,
+        "dev_pct": 35.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "swiss super league": {
+      "over": {
+        "n": 4,
+        "w": 2,
+        "l": 2,
+        "profit": 0.0,
+        "win_pct": 50.0,
+        "baseline": 72.0,
+        "dev_pct": -22.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 4,
+        "w": 3,
+        "l": 1,
+        "profit": 0.6,
+        "win_pct": 75.0,
+        "baseline": 90.0,
+        "dev_pct": -15.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 83.0,
+        "dev_pct": 17.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "btts": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.2,
+        "win_pct": 100.0,
+        "baseline": 65.0,
+        "dev_pct": 35.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "ryman premier": {
+      "over": {
+        "n": 6,
+        "w": 3,
+        "l": 3,
+        "profit": 0.0,
+        "win_pct": 50.0,
+        "baseline": 72.0,
+        "dev_pct": -22.0,
+        "caution_reasons": [
+          "win-rate deviates 22.0pp below our  72.0% target for over (actual 50.0%) -- doesn't go with our picks well",
+          "win-rate 50.0% is below the 55% absolute caution floor"
+        ],
+        "caution": true
+      },
+      "over15": {
+        "n": 8,
+        "w": 6,
+        "l": 2,
+        "profit": 1.2,
+        "win_pct": 75.0,
+        "baseline": 90.0,
+        "dev_pct": -15.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "btts": {
+        "n": 2,
+        "w": 1,
+        "l": 1,
+        "profit": 0.1,
+        "win_pct": 50.0,
+        "baseline": 65.0,
+        "dev_pct": -15.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 7,
+        "w": 6,
+        "l": 1,
+        "profit": 1.5,
+        "win_pct": 85.7,
+        "baseline": 85.0,
+        "dev_pct": 0.7,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 6,
+        "w": 3,
+        "l": 3,
+        "profit": 0.0,
+        "win_pct": 50.0,
+        "baseline": 83.0,
+        "dev_pct": -33.0,
+        "caution_reasons": [
+          "win-rate deviates 33.0pp below our  83.0% target for away_sc (actual 50.0%) -- doesn't go with our picks well",
+          "win-rate 50.0% is below the 55% absolute caution floor"
+        ],
+        "caution": true
+      },
+      "home_dw": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 88.0,
+        "dev_pct": -88.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "turkish super lig": {
+      "over": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 72.0,
+        "dev_pct": 28.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 90.0,
+        "dev_pct": 10.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 62.0,
+        "dev_pct": -62.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 2,
+        "w": 1,
+        "l": 1,
+        "profit": 0.0,
+        "win_pct": 50.0,
+        "baseline": 88.0,
+        "dev_pct": -38.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 3,
+        "w": 2,
+        "l": 1,
+        "profit": 0.3,
+        "win_pct": 66.7,
+        "baseline": 83.0,
+        "dev_pct": -16.3,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "ukrainian league": {
+      "home": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 62.0,
+        "dev_pct": 38.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 3,
+        "w": 3,
+        "l": 0,
+        "profit": 0.9,
+        "win_pct": 100.0,
+        "baseline": 88.0,
+        "dev_pct": 12.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
     "scottish league one": {
       "home": {
         "n": 1,
@@ -2614,6 +1578,30 @@
         "caution": false
       }
     },
+    "czech liga": {
+      "home_dw": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 88.0,
+        "dev_pct": 12.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
     "bulgarian league": {
       "home_sc": {
         "n": 1,
@@ -2623,6 +1611,131 @@
         "win_pct": 100.0,
         "baseline": 85.0,
         "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "austrian bundesliga": {
+      "home_sc": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 85.0,
+        "dev_pct": -85.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over": {
+        "n": 2,
+        "w": 1,
+        "l": 1,
+        "profit": 0.0,
+        "win_pct": 50.0,
+        "baseline": 72.0,
+        "dev_pct": -22.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 2,
+        "w": 1,
+        "l": 1,
+        "profit": 0.0,
+        "win_pct": 50.0,
+        "baseline": 90.0,
+        "dev_pct": -40.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 62.0,
+        "dev_pct": -62.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 88.0,
+        "dev_pct": 12.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "football conference south": {
+      "home_sc": {
+        "n": 9,
+        "w": 8,
+        "l": 1,
+        "profit": 2.1,
+        "win_pct": 88.9,
+        "baseline": 85.0,
+        "dev_pct": 3.9,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 62.0,
+        "dev_pct": 38.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 4,
+        "w": 3,
+        "l": 1,
+        "profit": 0.6,
+        "win_pct": 75.0,
+        "baseline": 88.0,
+        "dev_pct": -13.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 4,
+        "w": 4,
+        "l": 0,
+        "profit": 1.0,
+        "win_pct": 100.0,
+        "baseline": 83.0,
+        "dev_pct": 17.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over": {
+        "n": 3,
+        "w": 1,
+        "l": 2,
+        "profit": -0.3,
+        "win_pct": 33.3,
+        "baseline": 72.0,
+        "dev_pct": -38.7,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 3,
+        "w": 3,
+        "l": 0,
+        "profit": 0.9,
+        "win_pct": 100.0,
+        "baseline": 90.0,
+        "dev_pct": 10.0,
         "caution_reasons": [],
         "caution": false
       }
@@ -2673,6 +1786,19 @@
         "caution": false
       }
     },
+    "japanese j2 league": {
+      "away_sc": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 83.0,
+        "dev_pct": 17.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
     "korean k-league 1": {
       "away_sc": {
         "n": 1,
@@ -2686,6 +1812,155 @@
         "caution": false
       }
     },
+    "romanian liga 1": {
+      "away_sc": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 83.0,
+        "dev_pct": 17.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 88.0,
+        "dev_pct": 12.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "football league championship": {
+      "away_sc": {
+        "n": 3,
+        "w": 3,
+        "l": 0,
+        "profit": 0.8,
+        "win_pct": 100.0,
+        "baseline": 83.0,
+        "dev_pct": 17.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 7,
+        "w": 6,
+        "l": 1,
+        "profit": 1.5,
+        "win_pct": 85.7,
+        "baseline": 88.0,
+        "dev_pct": -2.3,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 9,
+        "w": 8,
+        "l": 1,
+        "profit": 2.1,
+        "win_pct": 88.9,
+        "baseline": 85.0,
+        "dev_pct": 3.9,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home": {
+        "n": 2,
+        "w": 1,
+        "l": 1,
+        "profit": 0.0,
+        "win_pct": 50.0,
+        "baseline": 62.0,
+        "dev_pct": -12.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 72.0,
+        "dev_pct": -72.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 90.0,
+        "dev_pct": -90.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "greek super league": {
+      "home": {
+        "n": 4,
+        "w": 4,
+        "l": 0,
+        "profit": 1.2,
+        "win_pct": 100.0,
+        "baseline": 62.0,
+        "dev_pct": 38.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 5,
+        "w": 5,
+        "l": 0,
+        "profit": 1.5,
+        "win_pct": 100.0,
+        "baseline": 88.0,
+        "dev_pct": 12.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.2,
+        "win_pct": 100.0,
+        "baseline": 83.0,
+        "dev_pct": 17.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
     "ecuador liga pro": {
       "home_dw": {
         "n": 1,
@@ -2695,6 +1970,52 @@
         "win_pct": 100.0,
         "baseline": 88.0,
         "dev_pct": 12.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 90.0,
+        "dev_pct": 10.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "spanish segunda": {
+      "away_sc": {
+        "n": 3,
+        "w": 1,
+        "l": 2,
+        "profit": -0.3,
+        "win_pct": 33.3,
+        "baseline": 83.0,
+        "dev_pct": -49.7,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 2,
+        "w": 1,
+        "l": 1,
+        "profit": 0.0,
+        "win_pct": 50.0,
+        "baseline": 85.0,
+        "dev_pct": -35.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 72.0,
+        "dev_pct": 28.0,
         "caution_reasons": [],
         "caution": false
       },
@@ -2883,6 +2204,63 @@
         "caution": false
       }
     },
+    "football league one": {
+      "home_sc": {
+        "n": 3,
+        "w": 3,
+        "l": 0,
+        "profit": 0.9,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 62.0,
+        "dev_pct": 38.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 4,
+        "w": 3,
+        "l": 1,
+        "profit": 0.6,
+        "win_pct": 75.0,
+        "baseline": 88.0,
+        "dev_pct": -13.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 6,
+        "w": 6,
+        "l": 0,
+        "profit": 1.6,
+        "win_pct": 100.0,
+        "baseline": 83.0,
+        "dev_pct": 17.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 90.0,
+        "dev_pct": 10.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
     "europa league": {
       "over": {
         "n": 1,
@@ -3019,6 +2397,133 @@
         "caution": false
       }
     },
+    "serbian league": {
+      "home_sc": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "belgium league": {
+      "home_dw": {
+        "n": 2,
+        "w": 1,
+        "l": 1,
+        "profit": 0.0,
+        "win_pct": 50.0,
+        "baseline": 88.0,
+        "dev_pct": -38.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 83.0,
+        "dev_pct": 17.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 72.0,
+        "dev_pct": 28.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 90.0,
+        "dev_pct": 10.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 3,
+        "w": 3,
+        "l": 0,
+        "profit": 0.9,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 62.0,
+        "dev_pct": 38.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "scottish championship": {
+      "away_sc": {
+        "n": 2,
+        "w": 1,
+        "l": 1,
+        "profit": 0.0,
+        "win_pct": 50.0,
+        "baseline": 83.0,
+        "dev_pct": -33.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 62.0,
+        "dev_pct": 38.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 3,
+        "w": 3,
+        "l": 0,
+        "profit": 0.9,
+        "win_pct": 100.0,
+        "baseline": 88.0,
+        "dev_pct": 12.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
     "fa trophy": {
       "over": {
         "n": 3,
@@ -3076,6 +2581,225 @@
         "caution": false
       }
     },
+    "hungarian league": {
+      "over": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 72.0,
+        "dev_pct": 28.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 90.0,
+        "dev_pct": 10.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 3,
+        "w": 3,
+        "l": 0,
+        "profit": 0.8,
+        "win_pct": 100.0,
+        "baseline": 83.0,
+        "dev_pct": 17.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "northern irish premier league": {
+      "over": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 72.0,
+        "dev_pct": 28.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 90.0,
+        "dev_pct": 10.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 3,
+        "w": 3,
+        "l": 0,
+        "profit": 0.9,
+        "win_pct": 100.0,
+        "baseline": 88.0,
+        "dev_pct": 12.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 4,
+        "w": 4,
+        "l": 0,
+        "profit": 1.2,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 83.0,
+        "dev_pct": -83.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "israeli league": {
+      "home_sc": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 85.0,
+        "dev_pct": -85.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "profit": -0.3,
+        "win_pct": 0.0,
+        "baseline": 83.0,
+        "dev_pct": -83.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "football league two": {
+      "away_sc": {
+        "n": 4,
+        "w": 3,
+        "l": 1,
+        "profit": 0.5,
+        "win_pct": 75.0,
+        "baseline": 83.0,
+        "dev_pct": -8.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over": {
+        "n": 3,
+        "w": 2,
+        "l": 1,
+        "profit": 0.3,
+        "win_pct": 66.7,
+        "baseline": 72.0,
+        "dev_pct": -5.3,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "over15": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 90.0,
+        "dev_pct": 10.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 3,
+        "w": 2,
+        "l": 1,
+        "profit": 0.3,
+        "win_pct": 66.7,
+        "baseline": 85.0,
+        "dev_pct": -18.3,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 62.0,
+        "dev_pct": 38.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_dw": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 88.0,
+        "dev_pct": 12.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
+    "portuguese liga": {
+      "home_dw": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 88.0,
+        "dev_pct": 12.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home_sc": {
+        "n": 2,
+        "w": 2,
+        "l": 0,
+        "profit": 0.6,
+        "win_pct": 100.0,
+        "baseline": 85.0,
+        "dev_pct": 15.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "home": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.3,
+        "win_pct": 100.0,
+        "baseline": 62.0,
+        "dev_pct": 38.0,
+        "caution_reasons": [],
+        "caution": false
+      }
+    },
     "scottish league cup": {
       "away_sc": {
         "n": 1,
@@ -3122,6 +2846,17 @@
         "win_pct": 100.0,
         "baseline": 72.0,
         "dev_pct": 28.0,
+        "caution_reasons": [],
+        "caution": false
+      },
+      "away_sc": {
+        "n": 1,
+        "w": 1,
+        "l": 0,
+        "profit": 0.2,
+        "win_pct": 100.0,
+        "baseline": 83.0,
+        "dev_pct": 17.0,
         "caution_reasons": [],
         "caution": false
       }
